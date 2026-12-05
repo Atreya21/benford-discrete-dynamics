@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440">
+<rect width="100%" height="100%" fill="#0f172a"/>
+<text x="70" y="32" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Leading-Digit Distributions vs. Benford's Law (Base 10)</text>
+<text x="70" y="51" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Comparing 2^k powers (k &lt; 10,000), Collatz orbits (n &lt;= 50,000), and 4-digit Kaprekar trajectories</text>
+<line x1="70" y1="375.0" x2="850" y2="375.0" stroke="#1e293b" stroke-width="1"/>
+<text x="60" y="379.0" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">0%</text>
+<line x1="70" y1="331.9" x2="850" y2="331.9" stroke="#1e293b" stroke-width="1"/>
+<text x="60" y="335.9" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">5%</text>
+<line x1="70" y1="288.9" x2="850" y2="288.9" stroke="#1e293b" stroke-width="1"/>
+<text x="60" y="292.9" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">10%</text>
+<line x1="70" y1="245.8" x2="850" y2="245.8" stroke="#1e293b" stroke-width="1"/>
+<text x="60" y="249.8" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">15%</text>
+<line x1="70" y1="202.8" x2="850" y2="202.8" stroke="#1e293b" stroke-width="1"/>
+<text x="60" y="206.8" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">20%</text>
+<line x1="70" y1="159.7" x2="850" y2="159.7" stroke="#1e293b" stroke-width="1"/>
+<text x="60" y="163.7" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">25%</text>
+<line x1="70" y1="116.7" x2="850" y2="116.7" stroke="#1e293b" stroke-width="1"/>
+<text x="60" y="120.7" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">30%</text>
+<line x1="70" y1="73.6" x2="850" y2="73.6" stroke="#1e293b" stroke-width="1"/>
+<text x="60" y="77.6" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="11">35%</text>
+<rect x="84.7" y="115.8" width="19.1" height="259.2" rx="2" fill="#38bdf8" opacity="0.9"/>
+<rect x="105.8" y="117.8" width="19.1" height="257.2" rx="2" fill="#f59e0b" opacity="0.9"/>
+<rect x="126.9" y="334.4" width="19.1" height="40.6" rx="2" fill="#f43f5e" opacity="0.9"/>
+<text x="113.3" y="395" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12">1</text>
+<rect x="171.4" y="223.4" width="19.1" height="151.6" rx="2" fill="#38bdf8" opacity="0.9"/>
+<rect x="192.5" y="225.7" width="19.1" height="149.3" rx="2" fill="#f59e0b" opacity="0.9"/>
+<rect x="213.5" y="350.7" width="19.1" height="24.3" rx="2" fill="#f43f5e" opacity="0.9"/>
+<text x="200.0" y="395" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12">2</text>
+<rect x="258.1" y="267.4" width="19.1" height="107.6" rx="2" fill="#38bdf8" opacity="0.9"/>
+<rect x="279.1" y="273.6" width="19.1" height="101.4" rx="2" fill="#f59e0b" opacity="0.9"/>
+<rect x="300.2" y="280.6" width="19.1" height="94.4" rx="2" fill="#f43f5e" opacity="0.9"/>
+<text x="286.7" y="395" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12">3</text>
+<rect x="344.7" y="291.5" width="19.1" height="83.5" rx="2" fill="#38bdf8" opacity="0.9"/>
+<rect x="365.8" y="274.7" width="19.1" height="100.3" rx="2" fill="#f59e0b" opacity="0.9"/>
+<rect x="386.9" y="287.1" width="19.1" height="87.9" rx="2" fill="#f43f5e" opacity="0.9"/>
+<text x="373.3" y="395" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12">4</text>
+<rect x="431.4" y="306.9" width="19.1" height="68.1" rx="2" fill="#38bdf8" opacity="0.9"/>
+<rect x="452.5" y="306.7" width="19.1" height="68.3" rx="2" fill="#f59e0b" opacity="0.9"/>
+<rect x="473.5" y="304.8" width="19.1" height="70.2" rx="2" fill="#f43f5e" opacity="0.9"/>
+<text x="460.0" y="395" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12">5</text>
+<rect x="518.1" y="317.3" width="19.1" height="57.7" rx="2" fill="#38bdf8" opacity="0.9"/>
+<rect x="539.1" y="326.8" width="19.1" height="48.2" rx="2" fill="#f59e0b" opacity="0.9"/>
+<rect x="560.2" y="117.5" width="19.1" height="257.5" rx="2" fill="#f43f5e" opacity="0.9"/>
+<text x="546.7" y="395" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12">6</text>
+<rect x="604.7" y="325.1" width="19.1" height="49.9" rx="2" fill="#38bdf8" opacity="0.9"/>
+<rect x="625.8" y="326.3" width="19.1" height="48.7" rx="2" fill="#f59e0b" opacity="0.9"/>
+<rect x="646.9" y="286.3" width="19.1" height="88.7" rx="2" fill="#f43f5e" opacity="0.9"/>
+<text x="633.3" y="395" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12">7</text>
+<rect x="691.4" y="330.9" width="19.1" height="44.1" rx="2" fill="#38bdf8" opacity="0.9"/>
+<rect x="712.5" y="328.0" width="19.1" height="47.0" rx="2" fill="#f59e0b" opacity="0.9"/>
+<rect x="733.5" y="209.8" width="19.1" height="165.2" rx="2" fill="#f43f5e" opacity="0.9"/>
+<text x="720.0" y="395" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12">8</text>
+<rect x="778.1" y="335.6" width="19.1" height="39.4" rx="2" fill="#38bdf8" opacity="0.9"/>
+<rect x="799.1" y="334.1" width="19.1" height="40.9" rx="2" fill="#f59e0b" opacity="0.9"/>
+<rect x="820.2" y="342.7" width="19.1" height="32.3" rx="2" fill="#f43f5e" opacity="0.9"/>
+<text x="806.7" y="395" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="12">9</text>
+<polyline fill="none" stroke="#e2e8f0" stroke-width="2.2" stroke-dasharray="5,3" points="113.3,115.8 200.0,223.4 286.7,267.4 373.3,291.5 460.0,306.8 546.7,317.4 633.3,325.1 720.0,331.0 806.7,335.6"/>
+<circle cx="113.3" cy="115.8" r="4" fill="#e2e8f0"/>
+<circle cx="200.0" cy="223.4" r="4" fill="#e2e8f0"/>
+<circle cx="286.7" cy="267.4" r="4" fill="#e2e8f0"/>
+<circle cx="373.3" cy="291.5" r="4" fill="#e2e8f0"/>
+<circle cx="460.0" cy="306.8" r="4" fill="#e2e8f0"/>
+<circle cx="546.7" cy="317.4" r="4" fill="#e2e8f0"/>
+<circle cx="633.3" cy="325.1" r="4" fill="#e2e8f0"/>
+<circle cx="720.0" cy="331.0" r="4" fill="#e2e8f0"/>
+<circle cx="806.7" cy="335.6" r="4" fill="#e2e8f0"/>
+<rect x="618" y="66" width="230" height="88" rx="6" fill="#1e293b" stroke="#334155"/>
+<line x1="630" y1="82" x2="648" y2="82" stroke="#e2e8f0" stroke-width="2.2" stroke-dasharray="5,3"/>
+<circle cx="639" cy="82" r="3.5" fill="#e2e8f0"/>
+<text x="656" y="86" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="11.5">Benford's Law log10(1+1/d)</text>
+<rect x="630" y="94" width="14" height="10" rx="2" fill="#38bdf8"/>
+<text x="656" y="103" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11.5">2^k Powers</text>
+<rect x="630" y="114" width="14" height="10" rx="2" fill="#f59e0b"/>
+<text x="656" y="123" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11.5">Collatz 3n+1</text>
+<rect x="630" y="134" width="14" height="10" rx="2" fill="#f43f5e"/>
+<text x="656" y="143" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11.5">Kaprekar (w=4)</text>
+<text x="460.0" y="424" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">First Significant Digit d</text>
+</svg>
